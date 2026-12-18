@@ -1,0 +1,3 @@
+-- Rex configuration, migrated from Ghostty on 2026-12-08.
+-- The Ghostty config binds no keys, so this file adds no bindings.
+-- Rex keeps all of its default keys, including cmd+k for the session picker.

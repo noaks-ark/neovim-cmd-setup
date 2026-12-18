@@ -1,5 +1,5 @@
 theme = "everforest-dark"
-mode = "auto"
+mode = "unified"
 line_numbers = false
 wrap_lines = false
 hunk_headers = true
